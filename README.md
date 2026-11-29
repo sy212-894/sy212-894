@@ -85,6 +85,35 @@ github:    sy212-894
 </tr>
 </table>
 
+<details>
+<summary><b>📁 Other Projects</b></summary>
+
+<br/>
+
+### 🏭 반도체 Fab AMR 관제 시스템
+
+반도체 공장 시뮬레이터에서 자율 이동 로봇의 배차와 충전을 최적화한 팀 프로젝트입니다.
+
+**담당** · 충전 강화학습 실험, 배차 보상 설계
+
+`Python` `Stable-Baselines3` `MaskablePPO`
+
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/sy212-894/insicon-ai-mcs)
+
+---
+
+### ⚙️ 반도체 공정 가스 교체 강화학습
+
+반도체 공정 시뮬레이터에서 장비의 가스 교체 시점을 결정하는 팀 프로젝트입니다.
+
+**담당** · DQN 실험 설계·실행·분석, 검증 과정의 메모리 누수 수정
+
+`Python` `DQN` `PPO`
+
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/sy212-894/26-2-rl-project-fab)
+
+</details>
+
 <br>
 
 ## 🛠️ Tech Stack
@@ -130,8 +159,7 @@ github:    sy212-894
 
 <br/>
 
-<details>
-<summary><b>그 밖의 프로젝트 사용 경험</b></summary>
+**Web / App & Others**
 
 <br/>
 
@@ -142,8 +170,6 @@ github:    sy212-894
 ![H3](https://img.shields.io/badge/H3-1E54B7?style=for-the-badge)
 
 웹 데모, 기존 화면 수정, 중계 서버와 위치 기반 알림 구현에서 사용
-
-</details>
 
 </div>
 
