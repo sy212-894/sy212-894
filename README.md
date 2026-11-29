@@ -169,8 +169,6 @@ github:    sy212-894
 ![Starlette](https://img.shields.io/badge/Starlette-2C3E50?style=for-the-badge)
 ![H3](https://img.shields.io/badge/H3-1E54B7?style=for-the-badge)
 
-웹 데모, 기존 화면 수정, 중계 서버와 위치 기반 알림 구현에서 사용
-
 </div>
 
 <br/>
