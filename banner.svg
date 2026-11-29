@@ -1,19 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Seoyeong Bang</title>
-  <desc id="desc">Artificial Intelligence, Sogang University. AI를 공부하고, 배운 것을 프로젝트로 만들어갑니다.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Seoyeong Bang, Artificial Intelligence">
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f2027"/><stop offset="1" stop-color="#274b59"/></linearGradient>
-    <linearGradient id="wave" x1="0" x2="1"><stop stop-color="#64ffda"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64ffda"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="340" rx="6" fill="url(#background)"/>
-  <rect width="1200" height="340" rx="6" fill="url(#grid)"/>
-  <g text-anchor="middle" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
-    <text x="600" y="75" fill="#b6d3d7" font-size="15" letter-spacing="4">HELLO, WORLD. I'M</text>
-    <text x="600" y="149" fill="#fff" font-size="64" font-weight="700" letter-spacing="-1.5">Seoyeong Bang</text>
-    <text x="600" y="190" fill="#64ffda" font-size="16" font-weight="600" letter-spacing="3">ARTIFICIAL INTELLIGENCE · SOGANG UNIVERSITY</text>
-    <text x="600" y="239" fill="#d5e6eb" font-size="20">AI를 공부하고, 배운 것을 프로젝트로 만들어갑니다.</text>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+
+  <g opacity="0.16">
+    <path fill="url(#wave)" d="M0,232 C200,196 340,268 600,240 C860,212 1000,272 1200,244 L1200,300 L0,300 Z">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite"
+        values="M0,232 C200,196 340,268 600,240 C860,212 1000,272 1200,244 L1200,300 L0,300 Z;
+                M0,244 C200,276 340,204 600,232 C860,260 1000,200 1200,232 L1200,300 L0,300 Z;
+                M0,232 C200,196 340,268 600,240 C860,212 1000,272 1200,244 L1200,300 L0,300 Z"/>
+    </path>
   </g>
-  <path d="M0 291C210 242 350 330 600 291S1000 261 1200 295V340H0Z" fill="url(#wave)" opacity=".13"/>
-  <path d="M0 317C220 350 410 265 670 310S1010 285 1200 310V340H0Z" fill="url(#wave)" opacity=".24"/>
+  <g opacity="0.28">
+    <path fill="url(#wave)" d="M0,258 C240,286 420,226 660,254 C900,282 1040,238 1200,262 L1200,300 L0,300 Z">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="M0,258 C240,286 420,226 660,254 C900,282 1040,238 1200,262 L1200,300 L0,300 Z;
+                M0,266 C240,232 420,290 660,262 C900,234 1040,286 1200,256 L1200,300 L0,300 Z;
+                M0,258 C240,286 420,226 660,254 C900,282 1040,238 1200,262 L1200,300 L0,300 Z"/>
+    </path>
+  </g>
+
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="112" font-size="68" font-weight="700" fill="#ffffff" letter-spacing="1">Seoyeong Bang</text>
+    <text x="600" y="152" font-size="19" font-weight="600" fill="#64ffda" letter-spacing="4">ARTIFICIAL INTELLIGENCE · SOGANG UNIVERSITY</text>
+
+    <g font-size="17" font-weight="500" fill="#cbd5e1">
+      <text x="600" y="203">
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+          keyTimes="0; 0.02; 0.23; 0.25; 1" values="0; 1; 1; 0; 0"/>
+        배운 내용을 프로젝트에 적용해 보면서 경험을 넓혀가고 있습니다.
+      </text>
+      <text x="600" y="203">
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+          keyTimes="0; 0.25; 0.27; 0.48; 0.50; 1" values="0; 0; 1; 1; 0; 0"/>
+        Learning AI and putting it into practice.
+      </text>
+      <text x="600" y="203">
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+          keyTimes="0; 0.50; 0.52; 0.73; 0.75; 1" values="0; 0; 1; 1; 0; 0"/>
+        Python · PyTorch · Machine Learning
+      </text>
+      <text x="600" y="203">
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite"
+          keyTimes="0; 0.75; 0.77; 0.98; 1" values="0; 0; 1; 1; 0"/>
+        From learning to building, one project at a time.
+      </text>
+    </g>
+  </g>
+
+  <g transform="translate(600 240)" text-anchor="middle" font-family="Consolas, Menlo, Monaco, monospace" font-size="13" fill="#7dd3fc" opacity="0.85">
+    <text x="0" y="0">SOGANG AI &#160;·&#160; INSIGHT &#160;·&#160; YEHS</text>
+  </g>
 </svg>

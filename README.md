@@ -1,13 +1,16 @@
 <img width="100%" src="./banner.svg" alt="Seoyeong Bang — Artificial Intelligence, Sogang University" />
 
 <div align="center">
-  <a href="https://github.com/sy212-894"><img src="https://img.shields.io/badge/GitHub-sy212--894-161b22?style=flat-square&amp;logo=github&amp;logoColor=64ffda" alt="GitHub sy212-894" /></a>
-  <a href="mailto:bsy2024@sogang.ac.kr"><img src="https://img.shields.io/badge/Email-bsy2024%40sogang.ac.kr-161b22?style=flat-square&amp;logo=gmail&amp;logoColor=64ffda" alt="Email bsy2024@sogang.ac.kr" /></a>
+
+<a href="mailto:bsy2024@sogang.ac.kr"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/sy212-894"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=sy212-894&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS" alt="Profile views" />
+
 </div>
 
 <br>
 
-## 01 · About Me
+## 👋 About
 
 안녕하세요! **서강대학교 인공지능학과 방서영**입니다.<br>
 배운 내용을 프로젝트에 적용해 보면서 경험을 넓혀가고 있습니다.
@@ -21,7 +24,7 @@ github:    sy212-894
 
 <br>
 
-## 02 · Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
@@ -29,7 +32,7 @@ github:    sy212-894
 
 <sub>01 / ROBOT LEARNING · 개인 프로젝트</sub>
 
-### RoboPick
+### 🤖 RoboPick
 
 **로봇 시범 데이터 선별 에이전트**
 
@@ -40,14 +43,14 @@ github:    sy212-894
 
 `Python` `robomimic` `Dify`
 
-[GitHub Repository ↗](https://github.com/sy212-894/robopick)
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/sy212-894/robopick)
 
 </td>
 <td width="50%" valign="top">
 
 <sub>02 / AI FOR SOCIAL GOOD · 팀 프로젝트</sub>
 
-### 돌아오길
+### 🏠 돌아오길
 
 **실종 치매 노인 수색 지원 서비스**
 
@@ -58,7 +61,7 @@ github:    sy212-894
 
 `Python` `FastAPI` `LLM · RAG`
 
-[GitHub Repository ↗](https://github.com/Donghaeng-AI-ROOKIE/Come-back-home)
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Donghaeng-AI-ROOKIE/Come-back-home)
 
 </td>
 </tr>
@@ -67,7 +70,7 @@ github:    sy212-894
 
 <sub>03 / SIGN LANGUAGE RECOGNITION · 진행 중</sub>
 
-### Sign-in-Bank
+### 🤟 Sign-in-Bank
 
 **수어로 말하는 은행 상담**
 
@@ -84,33 +87,84 @@ github:    sy212-894
 
 <br>
 
-## 03 · Languages & Tools
+## 🛠️ Tech Stack
 
-### 사용해 본 언어와 기술
+<div align="center">
 
-| 분야 | 언어 · 기술 |
-| :--- | :--- |
-| Languages | `Python` `SQL` `C` `C++` `Java` |
-| ML / Data | `PyTorch` `scikit-learn` `pandas` |
-| RL / Robotics | `Stable-Baselines3` `robomimic` |
-| Backend | `FastAPI` `SQLite` `pytest` |
-| AI Tools | `Dify` `Ollama` `MCP` |
-| Development | `Git / GitHub` `GitHub Actions` `Docker` |
+**Languages**
+
+![C / C++](https://img.shields.io/badge/C%20%2F%20C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
+<br/>
+
+**AI & Data Science**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-6750A4?style=for-the-badge)
+![robomimic](https://img.shields.io/badge/robomimic-276DC3?style=for-the-badge)
+
+<br/>
+
+**Backend & AI Tools**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Dify](https://img.shields.io/badge/Dify-1C64F2?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-6B4FBB?style=for-the-badge)
+
+<br/>
+
+**Development & Infrastructure**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+<br/>
 
 <details>
-<summary>그 밖의 프로젝트 사용 경험</summary>
+<summary><b>그 밖의 프로젝트 사용 경험</b></summary>
 
-`React` `React Native` `Expo` `Starlette` `H3`
+<br/>
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Starlette](https://img.shields.io/badge/Starlette-2C3E50?style=for-the-badge)
+![H3](https://img.shields.io/badge/H3-1E54B7?style=for-the-badge)
 
 웹 데모, 기존 화면 수정, 중계 서버와 위치 기반 알림 구현에서 사용
 
 </details>
 
-<sub>수업과 프로젝트에서 사용한 항목입니다. 각 기술의 경험 범위는 서로 다릅니다.</sub>
+</div>
 
-<br><br>
+<br/>
 
-## 04 · Experience & Awards
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img width="46%" src="./stats.svg" alt="GitHub stats" />
+<img width="46%" src="./langs.svg" alt="Repository languages" />
+
+<img width="93%" src="https://github-readme-activity-graph.vercel.app/graph?username=sy212-894&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=64FFDA&line=64FFDA&point=FFFFFF&area=true" alt="Contribution graph" />
+
+<sub>공개 활동 기준 · 언어 비율은 본인 소유 및 기여 저장소의 코드량 기준입니다.</sub>
+
+</div>
+
+<br/>
+
+## 🏆 Experience & Awards
 
 ### 주요 활동
 
@@ -137,7 +191,7 @@ github:    sy212-894
 
 <br>
 
-## 05 · Contact
+## 📫 Contact
 
 프로젝트와 공부한 내용을 GitHub에 기록합니다.
 
@@ -145,7 +199,15 @@ github:    sy212-894
 
 <br>
 
-<img width="100%" src="./footer.svg" alt="Learning, one project at a time." />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sy212-894/sy212-894/main/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sy212-894/sy212-894/main/github-contribution-grid-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/sy212-894/sy212-894/main/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+  </picture>
+</div>
+
+<img width="100%" src="./footer.svg" alt="Thanks for visiting" />
 
 <br>
 
