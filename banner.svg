@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Seoyeong Bang</title>
+  <desc id="desc">Artificial Intelligence, Sogang University. AI를 공부하고, 배운 것을 프로젝트로 만들어갑니다.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f2027"/><stop offset="1" stop-color="#274b59"/></linearGradient>
+    <linearGradient id="wave" x1="0" x2="1"><stop stop-color="#64ffda"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1200" height="340" rx="6" fill="url(#background)"/>
+  <rect width="1200" height="340" rx="6" fill="url(#grid)"/>
+  <g text-anchor="middle" font-family="Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+    <text x="600" y="75" fill="#b6d3d7" font-size="15" letter-spacing="4">HELLO, WORLD. I'M</text>
+    <text x="600" y="149" fill="#fff" font-size="64" font-weight="700" letter-spacing="-1.5">Seoyeong Bang</text>
+    <text x="600" y="190" fill="#64ffda" font-size="16" font-weight="600" letter-spacing="3">ARTIFICIAL INTELLIGENCE · SOGANG UNIVERSITY</text>
+    <text x="600" y="239" fill="#d5e6eb" font-size="20">AI를 공부하고, 배운 것을 프로젝트로 만들어갑니다.</text>
+  </g>
+  <path d="M0 291C210 242 350 330 600 291S1000 261 1200 295V340H0Z" fill="url(#wave)" opacity=".13"/>
+  <path d="M0 317C220 350 410 265 670 310S1010 285 1200 310V340H0Z" fill="url(#wave)" opacity=".24"/>
+</svg>
