@@ -156,9 +156,9 @@ github:    sy212-894
 <img width="46%" src="./stats.svg" alt="GitHub stats" />
 <img width="46%" src="./langs.svg" alt="Repository languages" />
 
-<img width="93%" src="https://github-readme-activity-graph.vercel.app/graph?username=sy212-894&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=64FFDA&line=64FFDA&point=FFFFFF&area=true" alt="Contribution graph" />
+<img width="93%" src="./activity.svg" alt="Contribution graph" />
 
-<sub>공개 활동 기준 · 언어 비율은 본인 소유 및 기여 저장소의 코드량 기준입니다.</sub>
+<sub>2026.11.29 기준 · 언어 카드는 포크를 포함한 공개 저장소의 주 언어별 개수입니다.</sub>
 
 </div>
 
@@ -201,9 +201,9 @@ github:    sy212-894
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sy212-894/sy212-894/main/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sy212-894/sy212-894/main/github-contribution-grid-snake.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/sy212-894/sy212-894/main/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+    <source media="(prefers-color-scheme: dark)" srcset="./github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./github-contribution-grid-snake.svg" />
+    <img width="100%" src="./github-contribution-grid-snake.svg" alt="Contribution snake animation" />
   </picture>
 </div>
 
